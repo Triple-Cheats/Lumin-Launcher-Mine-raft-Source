@@ -12,7 +12,7 @@ jobs:
       - name: Unpack and get dependencies
         shell: bash
         run: |
-          unzip -q lumen.zip
+          7z x lumen.zip
           cd lumenlauncher
           rm -rf libraries/libnbtplusplus cmake/vcpkg
           git clone https://github.com/PrismLauncher/libnbtplusplus.git libraries/libnbtplusplus
