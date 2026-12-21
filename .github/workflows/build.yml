@@ -15,6 +15,7 @@ jobs:
           7z x lumen.zip
           cd lumenlauncher
           mv launcher/resources/pe_light/icon launcher/resources/pe_light/scalable
+          sed -i 's/Q_INIT_RESOURCE(prismlauncher)/Q_INIT_RESOURCE(lumenlauncher)/' launcher/main.cpp
           rm -rf libraries/libnbtplusplus cmake/vcpkg
           git clone https://github.com/PrismLauncher/libnbtplusplus.git libraries/libnbtplusplus
           git clone https://github.com/microsoft/vcpkg.git cmake/vcpkg
